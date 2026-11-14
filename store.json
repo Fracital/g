@@ -1,0 +1,55 @@
+{
+	"games": [
+		{
+			"id": "papasfreeze",
+			"title": "Papa's Freezeria",
+			"description": "Serve delicious frozen treats to your customers in Papa's Freezeria!",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"cooking",
+				"restaurant",
+				"flash",
+				"simulator",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/papasfreeze/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/papasfreeze/papasfreezeria.swf"
+		},
+		{
+			"id": "portal2d",
+			"title": "Portal: Flash",
+			"description": "Navigate through challenging puzzles using portals in this 2D adaptation of the classic game Portal.",
+			"author": "Hen Mazolski & Ido Tal",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"platformer",
+				"strategy",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/portal2d/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/portal2d/Portal2D.swf"
+		},
+		{
+			"id": "run3",
+			"title": "Run 3",
+			"description": "Run, jump, and navigate through a series of challenging tunnels in space in this addictive endless runner game.",
+			"author": "Joseph Cloutier",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"endless-runner",
+				"platformer",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/run3/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/run3/run3.swf"
+		}
+	]
+}
