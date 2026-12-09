@@ -50,6 +50,536 @@
 			],
 			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/run3/index.png",
 			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/run3/run3.swf"
+		},
+		{
+			"id": "btd5",
+			"title": "Bloons TD 5",
+			"description": "Pop waves of bloons with an arsenal of monkey towers, upgrades, and special agents in this iconic tower defense classic.",
+			"author": "Ninja Kiwi",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"tower-defense",
+				"strategy",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/btd5/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/btd5/btd5.swf"
+		},
+		{
+			"id": "happywheels",
+			"title": "Happy Wheels",
+			"description": "Navigate outrageous ragdoll obstacle courses on quirky vehicles in this physics-based dark comedy classic.",
+			"author": "Jim Bonacci",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"physics",
+				"ragdoll",
+				"action",
+				"platformer",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/happywheels/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/happywheels/happywheels.swf"
+		},
+		{
+			"id": "escapingtheprison",
+			"title": "Escaping the Prison",
+			"description": "Help Henry Stickmin break out of jail by making hilarious split-second choices across multiple branching endings.",
+			"author": "PuffballsUnited",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"adventure",
+				"point-and-click",
+				"comedy",
+				"stickman",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/escapingtheprison/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/escapingtheprison/escapingtheprison.swf"
+		},
+		{
+			"id": "stealingthediamond",
+			"title": "Stealing the Diamond",
+			"description": "Pull off a daring museum heist as Henry Stickmin with clever gadgets, chaotic mishaps, and multiple endings.",
+			"author": "PuffballsUnited",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"adventure",
+				"point-and-click",
+				"comedy",
+				"stickman",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/stealingthediamond/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/stealingthediamond/stealingthediamond.swf"
+		},
+		{
+			"id": "infiltratingtheairship",
+			"title": "Infiltrating the Airship",
+			"description": "Take down the Toppat Clan aboard their massive flying fortress in this interactive Henry Stickmin adventure.",
+			"author": "PuffballsUnited",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"adventure",
+				"point-and-click",
+				"comedy",
+				"stickman",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/infiltratingtheairship/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/infiltratingtheairship/infiltratingtheairship.swf"
+		},
+		{
+			"id": "fleeingthecomplex",
+			"title": "Fleeing the Complex",
+			"description": "Escape the maximum-security Wall facility in one of the biggest, funniest branching Henry Stickmin episodes.",
+			"author": "PuffballsUnited",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"adventure",
+				"point-and-click",
+				"comedy",
+				"stickman",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/fleeingthecomplex/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/fleeingthecomplex/fleeingthecomplex.swf"
+		},
+		{
+			"id": "papaspizzeria",
+			"title": "Papa's Pizzeria",
+			"description": "Take orders, pile on toppings, bake pies to perfection, and slice them just right in the original Papa Louie restaurant game.",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"cooking",
+				"restaurant",
+				"simulator",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/papaspizzeria/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/papaspizzeria/papaspizzeria.swf"
+		},
+		{
+			"id": "papasburgeria",
+			"title": "Papa's Burgeria",
+			"description": "Grill patties to order and stack custom burgers for hungry customers in Papa's Burgeria.",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"cooking",
+				"restaurant",
+				"simulator",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/papasburgeria/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/papasburgeria/papasburgeria.swf"
+		},
+		{
+			"id": "papaswingeria",
+			"title": "Papa's Wingeria",
+			"description": "Fry crispy wings, toss them in savory sauces, and plate sides with precision in Papa's Wingeria.",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"cooking",
+				"restaurant",
+				"simulator",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/papaswingeria/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/papaswingeria/papaswingeria.swf"
+		},
+		{
+			"id": "papasdonuteria",
+			"title": "Papa's Donuteria",
+			"description": "Cut, fry, glaze, and decorate custom donuts for theme park visitors in Papa's Donuteria.",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"cooking",
+				"restaurant",
+				"simulator",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/papasdonuteria/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/papasdonuteria/papasdonuteria.swf"
+		},
+		{
+			"id": "jacksmith",
+			"title": "Jacksmith",
+			"description": "Smelt ore, hammer blades, and craft custom weapons for warrior animals before sending them into battle.",
+			"author": "Flipline Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"time-management",
+				"crafting",
+				"strategy",
+				"rpg",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/jacksmith/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/jacksmith/jacksmith.swf"
+		},
+		{
+			"id": "learntofly",
+			"title": "Learn to Fly",
+			"description": "Launch a determined penguin off an icy ramp and buy glider and rocket upgrades to prove penguins really can fly.",
+			"author": "Light Bringer Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"launcher",
+				"upgrade",
+				"arcade",
+				"physics",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly/learntofly.swf"
+		},
+		{
+			"id": "learntofly2",
+			"title": "Learn to Fly 2",
+			"description": "Smash through giant icebergs with sleds, boosts, and wild contraptions in this beloved launcher sequel.",
+			"author": "Light Bringer Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"launcher",
+				"upgrade",
+				"arcade",
+				"physics",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly2/learntofly2.swf"
+		},
+		{
+			"id": "learntofly3",
+			"title": "Learn to Fly 3",
+			"description": "Blast straight up toward space with customizable rockets, boosters, and stages in the vertical Learn to Fly finale.",
+			"author": "Light Bringer Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"launcher",
+				"upgrade",
+				"arcade",
+				"physics",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly3/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/learntofly3/learntofly3.swf"
+		},
+		{
+			"id": "ducklife2",
+			"title": "Duck Life 2",
+			"description": "Train your duck in running, flying, swimming, and climbing to compete in tournaments around the world.",
+			"author": "Wix Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"racing",
+				"training",
+				"upgrade",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife2/ducklife2.swf"
+		},
+		{
+			"id": "ducklife3",
+			"title": "Duck Life 3: Evolution",
+			"description": "Pick a genetically modified duck with unique strengths, train its skills, and evolve into a racing champion.",
+			"author": "Wix Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"racing",
+				"training",
+				"upgrade",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife3/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife3/ducklife3.swf"
+		},
+		{
+			"id": "ducklife4",
+			"title": "Duck Life 4",
+			"description": "Build a whole team of champion ducks, master new training mini-games, and conquer tournaments across six regions.",
+			"author": "Wix Games",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"racing",
+				"training",
+				"upgrade",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife4/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/ducklife4/ducklife4.swf"
+		},
+		{
+			"id": "supermario63",
+			"title": "Super Mario 63",
+			"description": "Explore Peach's Castle and beyond in a fan-made 2D platformer blending Super Mario 64 with FLUDD mechanics.",
+			"author": "Runouw",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"platformer",
+				"adventure",
+				"action",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/supermario63/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/supermario63/supermario63.swf"
+		},
+		{
+			"id": "fancypantsadventure",
+			"title": "The Fancy Pants Adventures",
+			"description": "Sprint, slide, and wall-jump through hand-drawn worlds with silky-smooth momentum in this classic Flash platformer.",
+			"author": "Brad Borne",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"platformer",
+				"adventure",
+				"stickman",
+				"action",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/fancypantsadventure/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/fancypantsadventure/fancypantsadventure.swf"
+		},
+		{
+			"id": "impossiblequiz",
+			"title": "The Impossible Quiz",
+			"description": "Test your lateral thinking, reflexes, and patience against 110 absurd trick questions and mini-challenges.",
+			"author": "Splapp-Me-Do",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"trivia",
+				"comedy",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/impossiblequiz/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/impossiblequiz/impossiblequiz.swf"
+		},
+		{
+			"id": "impossiblequiz2",
+			"title": "The Impossible Quiz 2",
+			"description": "Face 120 brand-new brain-bending trick questions, puns, and chaotic mini-games in the sequel to The Impossible Quiz.",
+			"author": "Splapp-Me-Do",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"trivia",
+				"comedy",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/impossiblequiz2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/impossiblequiz2/impossiblequiz2.swf"
+		},
+		{
+			"id": "stickwar",
+			"title": "Stick War",
+			"description": "Mine gold, train archers and swordwrath, and command your stick-figure army to conquer neighboring nations.",
+			"author": "Crazy Jay",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"strategy",
+				"action",
+				"stickman",
+				"war",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/stickwar/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/stickwar/stickwar.swf"
+		},
+		{
+			"id": "supersmashflash",
+			"title": "Super Smash Flash",
+			"description": "Battle across classic stages with a huge crossover roster of iconic game and anime fighters.",
+			"author": "McLeodGaming",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"fighting",
+				"action",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/supersmashflash/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/supersmashflash/supersmashflash.swf"
+		},
+		{
+			"id": "gunmayhem2",
+			"title": "Gun Mayhem 2: More Mayhem",
+			"description": "Blast opponents off chaotic multi-level arenas using an over-the-top arsenal of weapons and explosives.",
+			"author": "Kevin Gu",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"shooter",
+				"action",
+				"fighting",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/gunmayhem2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/gunmayhem2/gunmayhem2.swf"
+		},
+		{
+			"id": "vex",
+			"title": "Vex",
+			"description": "Leap, climb, and dodge lethal spikes and saws through tight precision platforming acts.",
+			"author": "Amazing Adam",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"platformer",
+				"stickman",
+				"action",
+				"arcade",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/vex/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/vex/vex.swf"
+		},
+		{
+			"id": "qwop",
+			"title": "QWOP",
+			"description": "Control each thigh and calf independently with four keys as you attempt to sprint 100 meters without face-planting.",
+			"author": "Bennett Foddy",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"physics",
+				"sports",
+				"comedy",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/qwop/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/qwop/qwop.swf"
+		},
+		{
+			"id": "n",
+			"title": "N",
+			"description": "Master momentum, wall-jumping, and razor-sharp timing as a nimble ninja evading mines, drones, and lasers.",
+			"author": "Metanet Software",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"platformer",
+				"action",
+				"puzzle",
+				"ninja",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/n/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/n/n.swf"
+		},
+		{
+			"id": "superfighters",
+			"title": "Superfighters",
+			"description": "Dive, roll, punch, and shoot your way through destructible retro arenas in chaotic 2D action brawls.",
+			"author": "MythoLogic Interactive",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"fighting",
+				"shooter",
+				"action",
+				"arcade",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/superfighters/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/superfighters/superfighters.swf"
+		},
+		{
+			"id": "swordsandsandals2",
+			"title": "Swords and Sandals 2",
+			"description": "Create a gladiator, upgrade your armor and magic, and fight through turn-based arena tournaments for glory.",
+			"author": "Whiskeybarrel Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"rpg",
+				"fighting",
+				"strategy",
+				"turn-based",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/swordsandsandals2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/swordsandsandals2/swordsandsandals2.swf"
+		},
+		{
+			"id": "stickrpg",
+			"title": "Stick RPG",
+			"description": "Work jobs, hit the gym, study, and carve out your own life story in an open-ended stick-figure city.",
+			"author": "XGen Studios",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"rpg",
+				"simulator",
+				"stickman",
+				"open-world",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/stickrpg/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/stickrpg/stickrpg.swf"
 		}
 	]
 }
