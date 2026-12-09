@@ -580,6 +580,91 @@
 			],
 			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/stickrpg/index.png",
 			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/stickrpg/stickrpg.swf"
+		},
+		{
+			"id": "factoryballs",
+			"title": "Factory Balls",
+			"description": "Use paint buckets, masks, tools, and clever sequencing to craft custom balls matching each order on the assembly line.",
+			"author": "Bart Bonte",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"logic",
+				"casual",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs/factoryballs.swf"
+		},
+		{
+			"id": "factoryballs2",
+			"title": "Factory Balls 2",
+			"description": "Back on the factory floor with fresh tools, trickier patterns, and brand-new color-layering puzzles to solve.",
+			"author": "Bart Bonte",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"logic",
+				"casual",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs2/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs2/factoryballs2.swf"
+		},
+		{
+			"id": "factoryballs3",
+			"title": "Factory Balls 3",
+			"description": "Master inventive new gadgets, patterns, and multi-step combinations across 30 clever ball-crafting puzzles.",
+			"author": "Bart Bonte",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"logic",
+				"casual",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs3/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs3/factoryballs3.swf"
+		},
+		{
+			"id": "factoryballs4",
+			"title": "Factory Balls 4",
+			"description": "Take on the toughest factory line yet with unexpected tools, layered designs, and ingenious logical twists.",
+			"author": "Bart Bonte",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"logic",
+				"casual",
+				"flash",
+				"og"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs4/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballs4/factoryballs4.swf"
+		},
+		{
+			"id": "factoryballschristmas",
+			"title": "Factory Balls: Christmas Edition",
+			"description": "Craft festive holiday ornaments using winter tools, paint, and creative sequencing in this special Factory Balls edition.",
+			"author": "Bart Bonte",
+			"version": "1.0.0",
+			"type": "flash",
+			"tags": [
+				"puzzle",
+				"logic",
+				"casual",
+				"holiday",
+				"flash"
+			],
+			"thumbnail": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballschristmas/index.png",
+			"swfUrl": "https://raw.githubusercontent.com/Fracital/g/main/games/factoryballschristmas/factoryballschristmas.swf"
 		}
 	]
 }
